@@ -28,7 +28,7 @@ I like fixing things upstream instead of working around them. Below is a summary
 - **[OpenFeature Providers for .NET](https://github.com/open-feature/dotnet-sdk-contrib)** ([#652](https://github.com/open-feature/dotnet-sdk-contrib/pull/652)): Added an Unleash provider for OpenFeature .NET.
 - **[GraphQL .NET](https://github.com/graphql-dotnet/graphql-dotnet)** ([#3913](https://github.com/graphql-dotnet/graphql-dotnet/pull/3913)): Introduced an optional `IGraphTypeFactory`.
 - **[RxJS](https://github.com/ReactiveX/rxjs)** ([#4434](https://github.com/ReactiveX/rxjs/pull/4434)): Fixed `Observable.subscribe` so the operator teardown logic is added to the returned subscription.
-- **[terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak)** ([#170](https://github.com/keycloak/terraform-provider-keycloak/pull/170)): PKCE support for OIDC clients.
+- **[Terraform provider for Keycloak](https://github.com/keycloak/terraform-provider-keycloak)** ([#170](https://github.com/keycloak/terraform-provider-keycloak/pull/170)): PKCE support for OIDC clients.
 - **[Kafka Connect JDBC Connector](https://github.com/confluentinc/kafka-connect-jdbc)** ([#477](https://github.com/confluentinc/kafka-connect-jdbc/pull/477)): Support for UUID columns.
 
 ### 📦 By Project
@@ -39,7 +39,7 @@ I like fixing things upstream instead of working around them. Below is a summary
 | | [Moby Ryuk](https://github.com/testcontainers/moby-ryuk) | 3 (3) | 2 | Signal handling, thread safety, prune logic |
 | | [Playwright](https://github.com/microsoft/playwright) | 1 (1) | 2 | Generic Linux support in browser registry |
 | 🔐 Identity | [Keycloak](https://github.com/keycloak/keycloak) | 2 (1 co-authored) | 1 | URL-encoding of realm names, safe path segments |
-| | [terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) | 2 (2) | 2 | PKCE, SAML IdP `entity_id` |
+| | [Terraform provider for Keycloak](https://github.com/keycloak/terraform-provider-keycloak) | 2 (2) | 2 | PKCE, SAML IdP `entity_id` |
 | | [oidc-client-ts](https://github.com/authts/oidc-client-ts) · [react-oidc-context](https://github.com/authts/react-oidc-context) | 2 (2) | 2 | Correct sign-out event handling |
 | | [Turborepo Remote Cache](https://github.com/ducktors/turborepo-remote-cache) | 1 (1) | 2 | JWT role and scope claim checks |
 | 🌊 Data & Messaging | [Debezium](https://github.com/debezium/debezium) · [PostgreSQL JDBC Driver](https://github.com/pgjdbc/pgjdbc) | 2 (2) | 1 | Temporary replication slots |
