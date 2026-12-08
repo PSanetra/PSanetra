@@ -155,6 +155,7 @@ Related: generic database configuration for the `keycloakx` chart ([thomasdarimo
 | Project | Language | Description |
 |---|---|---|
 | [git-semver](https://github.com/PSanetra/git-semver) | Go | CLI that calculates semantic versions from git history and tags ([listed on conventionalcommits.org](https://www.conventionalcommits.org/en/about/)) |
+| [kfee](https://github.com/PSanetra/kfee) | Go | Kafka TUI client, a feature fork of [ktea](https://github.com/jonas-grgt/ktea). Adds Avro and schemaless Protobuf decoding, jq transformations, a live record preview, topic-wide search, configurable key bindings, a Confluent Cloud setup wizard and a Nix flake |
 | [git-semver-actions](https://github.com/PSanetra/git-semver-actions) | Shell | GitHub Actions for git-semver |
 | [bind-observable](https://github.com/PSanetra/bind-observable) | TypeScript | Decorator that binds class properties to observable companion properties |
 | [demo-pod](https://github.com/PSanetra/demo-pod) | TypeScript | Demo service showing various aspects of Kubernetes Pods |
