@@ -12,7 +12,7 @@ I like fixing things upstream instead of working around them. Below is a summary
 | 🐛 **Issues reported to external projects** | **122** in 79 repositories (100 resolved/closed) |
 | 🌍 **External repositories contributed to** | **108** (PRs or issues) |
 | 🏢 **codecentric** | **89 commits** · 2 PRs · 11 issues in 3 repositories |
-| 🛠️ **Own projects** | **1,000+ commits** · 16 public repositories · ⭐ 63 stars |
+| 🛠️ **Own projects** | **1,000+ commits** · 16 public repositories |
 
 <sub>Numbers are taken from the GitHub API (default branches, December 2026). Mirrors and copies of upstream repositories are excluded.</sub>
 
@@ -135,8 +135,8 @@ Besides PRs, I have reported **122 issues** to **79 external repositories**, mos
 
 | Repository | Role | Commits | PRs | Issues | Description |
 |---|---|:-:|:-:|:-:|---|
-| [single-page-application-server](https://github.com/codecentric/single-page-application-server) ⭐ 18 | Creator & maintainer | 72 | 1 | 11 | Hardened base image and Helm chart for serving SPAs |
-| [microsoft-entra-id-playground](https://github.com/codecentric/microsoft-entra-id-playground) ⭐ 5 | Author | 16 | – | – | Demo of service-to-service auth with Microsoft Entra ID |
+| [single-page-application-server](https://github.com/codecentric/single-page-application-server) | Creator & maintainer | 72 | 1 | 11 | Hardened base image and Helm chart for serving SPAs |
+| [microsoft-entra-id-playground](https://github.com/codecentric/microsoft-entra-id-playground) | Author | 16 | – | – | Demo of service-to-service auth with Microsoft Entra ID |
 | [helm-charts](https://github.com/codecentric/helm-charts) | Contributor | 1 | 1 | – | `keycloakx` chart fix |
 
 **single-page-application-server: notable work**
@@ -150,16 +150,16 @@ Related: generic database configuration for the `keycloakx` chart ([thomasdarimo
 
 ## 🛠️ Own Projects
 
-**1,000+ commits** · **16 public repositories** · ⭐ **63 stars**
+**1,000+ commits** · **16 public repositories**
 
-| Project | ⭐ | Language | Description |
-|---|:-:|---|---|
-| [git-semver](https://github.com/PSanetra/git-semver) | 46 | Go | CLI that calculates semantic versions from git history and tags ([listed on conventionalcommits.org](https://www.conventionalcommits.org/en/about/)) |
-| [git-semver-actions](https://github.com/PSanetra/git-semver-actions) | – | Shell | GitHub Actions for git-semver |
-| [bind-observable](https://github.com/PSanetra/bind-observable) | 16 | TypeScript | Decorator that binds class properties to observable companion properties |
-| [demo-pod](https://github.com/PSanetra/demo-pod) | 1 | TypeScript | Demo service showing various aspects of Kubernetes Pods |
-| [http-db](https://github.com/PSanetra/http-db) | – | Go | Simple key-value database |
-| [entity-cache-js](https://github.com/PSanetra/entity-cache-js) | – | TypeScript | Manages JavaScript data in caches |
+| Project | Language | Description |
+|---|---|---|
+| [git-semver](https://github.com/PSanetra/git-semver) | Go | CLI that calculates semantic versions from git history and tags ([listed on conventionalcommits.org](https://www.conventionalcommits.org/en/about/)) |
+| [git-semver-actions](https://github.com/PSanetra/git-semver-actions) | Shell | GitHub Actions for git-semver |
+| [bind-observable](https://github.com/PSanetra/bind-observable) | TypeScript | Decorator that binds class properties to observable companion properties |
+| [demo-pod](https://github.com/PSanetra/demo-pod) | TypeScript | Demo service showing various aspects of Kubernetes Pods |
+| [http-db](https://github.com/PSanetra/http-db) | Go | Simple key-value database |
+| [entity-cache-js](https://github.com/PSanetra/entity-cache-js) | TypeScript | Manages JavaScript data in caches |
 
 ## 📅 Timeline
 
