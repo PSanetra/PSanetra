@@ -3,7 +3,7 @@
 Software engineer at **[codecentric](https://github.com/codecentric)**, working on the .NET, Go, TypeScript and Java ecosystems, with a strong interest in **Kubernetes, cloud infrastructure, identity (OIDC/Keycloak/Entra ID), event streaming (Kafka/MQTT)** and developer tooling.
 I like fixing things upstream instead of working around them. Below is a summary of my open-source contributions since 2015.
 
-## 📊 At a Glance
+## 📊 Overview
 
 | | |
 |---|---|
