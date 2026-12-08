@@ -33,7 +33,7 @@ gh api -X GET search/commits -f q="\"Philip Sanetra\" -author:PSanetra"  # co-au
 ## Content rules
 
 - Refer to projects by their official names as found in their README titles, e.g. "Apache Avro" rather than `apache/avro`. The full PR list is the exception and keeps `owner/repo#number`.
-- Name choices set by the owner: "OpenFeature Providers for .NET", "GraphQL .NET", "Terraform provider for Keycloak".
+- Name choices set by the owner: "OpenFeature Providers for .NET", "GraphQL .NET", "Terraform provider for Keycloak", "KubeOps (.NET Kubernetes Operator SDK)".
 - Highlights list only substantial contributions. Typos, docs-only and other trivial PRs belong in the full list only.
 - Don't show star counts.
 - Include forks only if they add significant exclusive features of their own (e.g. kfee).

@@ -50,7 +50,7 @@ I like fixing things upstream instead of working around them. Below is a summary
 | | [Pyzeebe](https://github.com/camunda-community-hub/pyzeebe) | 1 (1) | 2 | Standard environment variable support |
 | | [CloudEvents JavaScript SDK](https://github.com/cloudevents/sdk-javascript) | 1 (1) | 2 | Immutable, enumerable `data` field |
 | ☸️ Kubernetes & Cloud | [Kubernetes C# Client](https://github.com/kubernetes-client/csharp) | 2 (1) | 2 | `LeaderElector` API, resource leak fix |
-| | [KubeOps](https://github.com/dotnet/dotnet-operator-sdk) | 2 | 7 | Multi-target SDK support |
+| | [KubeOps (.NET Kubernetes Operator SDK)](https://github.com/dotnet/dotnet-operator-sdk) | 2 | 7 | Multi-target SDK support |
 | | [Terraform Provider for Azure](https://github.com/hashicorp/terraform-provider-azurerm) | – | 7 | Bug reports |
 | | Azure ([AKS](https://github.com/Azure/AKS), [AAD Pod Identity](https://github.com/Azure/aad-pod-identity), [Azure SDK for .NET](https://github.com/Azure/azure-sdk-for-net), …) | 1 | 17 | Bug reports across AKS, SDKs, Functions |
 | ⚙️ .NET & Frontend | [GraphQL .NET](https://github.com/graphql-dotnet/graphql-dotnet) | 1 (1) | – | `IGraphTypeFactory` |
