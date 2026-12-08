@@ -26,7 +26,7 @@ I like fixing things upstream instead of working around them. Below is a summary
 - **Testcontainers resource reaper for .NET**: added Ryuk support to [Testcontainers for .NET #413](https://github.com/testcontainers/testcontainers-dotnet/pull/413) and hardened [Moby Ryuk](https://github.com/testcontainers/moby-ryuk) itself: signal handling ([#22](https://github.com/testcontainers/moby-ryuk/pull/22)), thread safety ([#24](https://github.com/testcontainers/moby-ryuk/pull/24)), prune logic refactoring ([#33](https://github.com/testcontainers/moby-ryuk/pull/33)).
 - **[MQTTnet](https://github.com/dotnet/MQTTnet)** ([#891](https://github.com/dotnet/MQTTnet/pull/891)): Introduced asynchronous message processing.
 - **[OpenFeature Providers for .NET](https://github.com/open-feature/dotnet-sdk-contrib)** ([#652](https://github.com/open-feature/dotnet-sdk-contrib/pull/652)): Added an Unleash provider for OpenFeature .NET.
-- **[GraphQL for .NET](https://github.com/graphql-dotnet/graphql-dotnet)** ([#3913](https://github.com/graphql-dotnet/graphql-dotnet/pull/3913)): Introduced an optional `IGraphTypeFactory`.
+- **[GraphQL .NET](https://github.com/graphql-dotnet/graphql-dotnet)** ([#3913](https://github.com/graphql-dotnet/graphql-dotnet/pull/3913)): Introduced an optional `IGraphTypeFactory`.
 - **[RxJS](https://github.com/ReactiveX/rxjs)** ([#4434](https://github.com/ReactiveX/rxjs/pull/4434)): Fixed `Observable.subscribe` so the operator teardown logic is added to the returned subscription.
 - **[terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak)** ([#170](https://github.com/keycloak/terraform-provider-keycloak/pull/170)): PKCE support for OIDC clients.
 - **[Kafka Connect JDBC Connector](https://github.com/confluentinc/kafka-connect-jdbc)** ([#477](https://github.com/confluentinc/kafka-connect-jdbc/pull/477)): Support for UUID columns.
@@ -53,7 +53,7 @@ I like fixing things upstream instead of working around them. Below is a summary
 | | [KubeOps](https://github.com/dotnet/dotnet-operator-sdk) | 2 | 7 | Multi-target SDK support |
 | | [Terraform Provider for Azure](https://github.com/hashicorp/terraform-provider-azurerm) | – | 7 | Bug reports |
 | | Azure ([AKS](https://github.com/Azure/AKS), [AAD Pod Identity](https://github.com/Azure/aad-pod-identity), [Azure SDK for .NET](https://github.com/Azure/azure-sdk-for-net), …) | 1 | 17 | Bug reports across AKS, SDKs, Functions |
-| ⚙️ .NET & Frontend | [GraphQL for .NET](https://github.com/graphql-dotnet/graphql-dotnet) | 1 (1) | – | `IGraphTypeFactory` |
+| ⚙️ .NET & Frontend | [GraphQL .NET](https://github.com/graphql-dotnet/graphql-dotnet) | 1 (1) | – | `IGraphTypeFactory` |
 | | [OpenFeature Providers for .NET](https://github.com/open-feature/dotnet-sdk-contrib) · [Unleash .NET Client](https://github.com/Unleash/unleash-dotnet-sdk) | 2 (2) | 1 | Unleash provider, bootstrap NRE fix |
 | | [RxJS](https://github.com/ReactiveX/rxjs) | 1 (1) | – | Subscription teardown fix |
 | 🚀 Release tooling | [semantic-release-cli](https://github.com/semantic-release/cli) | 2 (1) | – | npm OTP login |
