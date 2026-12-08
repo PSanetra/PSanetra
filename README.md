@@ -20,48 +20,48 @@ I like fixing things upstream instead of working around them. Below is a summary
 
 ### ✨ Highlights
 
-- **[apache/avro#1357](https://github.com/apache/avro/pull/1357)**: Discovered and fixed [CVE-2021-43045](https://www.cve.org/CVERecord?id=CVE-2021-43045), a denial-of-service vulnerability in the C# Avro library: invalid input could cause a `StackOverflowException` or `OutOfMemoryException` (AVRO-3225, AVRO-3226, fixed in Avro 1.11.0).
-- **[keycloak/keycloak `65bdf1a`](https://github.com/keycloak/keycloak/commit/65bdf1a60474aef735c8fd7dda3fc53185758a76)**: Realm names are now URL-encoded in console URIs, which made client redirect URIs valid again (co-authored, from [#25808](https://github.com/keycloak/keycloak/pull/25808)).
-- **Temporary Postgres replication slots across the CDC stack**: [pgjdbc/pgjdbc#1306](https://github.com/pgjdbc/pgjdbc/pull/1306) extended the replication slot builder DSL, and [debezium/debezium#648](https://github.com/debezium/debezium/pull/648) uses it with Postgres ≥ 10 (DBZ-934).
-- **Testcontainers resource reaper for .NET**: added Ryuk support to [testcontainers-dotnet#413](https://github.com/testcontainers/testcontainers-dotnet/pull/413) and hardened [moby-ryuk](https://github.com/testcontainers/moby-ryuk) itself: signal handling ([#22](https://github.com/testcontainers/moby-ryuk/pull/22)), thread safety ([#24](https://github.com/testcontainers/moby-ryuk/pull/24)), prune logic refactoring ([#33](https://github.com/testcontainers/moby-ryuk/pull/33)).
-- **[dotnet/MQTTnet#891](https://github.com/dotnet/MQTTnet/pull/891)**: Introduced asynchronous message processing in MQTTnet.
-- **[open-feature/dotnet-sdk-contrib#652](https://github.com/open-feature/dotnet-sdk-contrib/pull/652)**: Added an Unleash provider for OpenFeature .NET.
-- **[graphql-dotnet/graphql-dotnet#3913](https://github.com/graphql-dotnet/graphql-dotnet/pull/3913)**: Introduced an optional `IGraphTypeFactory`.
-- **[ReactiveX/rxjs#4434](https://github.com/ReactiveX/rxjs/pull/4434)**: Fixed `Observable.subscribe` so the operator teardown logic is added to the returned subscription.
-- **[keycloak/terraform-provider-keycloak#170](https://github.com/keycloak/terraform-provider-keycloak/pull/170)**: PKCE support for OIDC clients.
-- **[confluentinc/kafka-connect-jdbc#477](https://github.com/confluentinc/kafka-connect-jdbc/pull/477)**: Support for UUID columns.
+- **[Apache Avro](https://github.com/apache/avro)** ([#1357](https://github.com/apache/avro/pull/1357)): Discovered and fixed [CVE-2021-43045](https://www.cve.org/CVERecord?id=CVE-2021-43045), a denial-of-service vulnerability in the C# Avro library: invalid input could cause a `StackOverflowException` or `OutOfMemoryException` (AVRO-3225, AVRO-3226, fixed in Avro 1.11.0).
+- **[Keycloak](https://github.com/keycloak/keycloak)** ([`65bdf1a`](https://github.com/keycloak/keycloak/commit/65bdf1a60474aef735c8fd7dda3fc53185758a76)): Realm names are now URL-encoded in console URIs, which made client redirect URIs valid again (co-authored, from [#25808](https://github.com/keycloak/keycloak/pull/25808)).
+- **Temporary Postgres replication slots across the CDC stack**: [PostgreSQL JDBC Driver #1306](https://github.com/pgjdbc/pgjdbc/pull/1306) extended the replication slot builder DSL, and [Debezium #648](https://github.com/debezium/debezium/pull/648) uses it with Postgres ≥ 10 (DBZ-934).
+- **Testcontainers resource reaper for .NET**: added Ryuk support to [Testcontainers for .NET #413](https://github.com/testcontainers/testcontainers-dotnet/pull/413) and hardened [Moby Ryuk](https://github.com/testcontainers/moby-ryuk) itself: signal handling ([#22](https://github.com/testcontainers/moby-ryuk/pull/22)), thread safety ([#24](https://github.com/testcontainers/moby-ryuk/pull/24)), prune logic refactoring ([#33](https://github.com/testcontainers/moby-ryuk/pull/33)).
+- **[MQTTnet](https://github.com/dotnet/MQTTnet)** ([#891](https://github.com/dotnet/MQTTnet/pull/891)): Introduced asynchronous message processing.
+- **[OpenFeature .NET Contributions](https://github.com/open-feature/dotnet-sdk-contrib)** ([#652](https://github.com/open-feature/dotnet-sdk-contrib/pull/652)): Added an Unleash provider for OpenFeature .NET.
+- **[GraphQL for .NET](https://github.com/graphql-dotnet/graphql-dotnet)** ([#3913](https://github.com/graphql-dotnet/graphql-dotnet/pull/3913)): Introduced an optional `IGraphTypeFactory`.
+- **[RxJS](https://github.com/ReactiveX/rxjs)** ([#4434](https://github.com/ReactiveX/rxjs/pull/4434)): Fixed `Observable.subscribe` so the operator teardown logic is added to the returned subscription.
+- **[terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak)** ([#170](https://github.com/keycloak/terraform-provider-keycloak/pull/170)): PKCE support for OIDC clients.
+- **[Kafka Connect JDBC Connector](https://github.com/confluentinc/kafka-connect-jdbc)** ([#477](https://github.com/confluentinc/kafka-connect-jdbc/pull/477)): Support for UUID columns.
 
 ### 📦 By Project
 
 | Area | Project | PRs (merged) | Issues | Notable work |
 |---|---|:-:|:-:|---|
-| 🧪 Testing | [testcontainers/testcontainers-dotnet](https://github.com/testcontainers/testcontainers-dotnet) | 5 (3) | – | Ryuk resource reaper, remote Docker host fixes |
-| | [testcontainers/moby-ryuk](https://github.com/testcontainers/moby-ryuk) | 3 (3) | 2 | Signal handling, thread safety, prune logic |
-| | [microsoft/playwright](https://github.com/microsoft/playwright) | 1 (1) | 2 | Generic Linux support in browser registry |
-| 🔐 Identity | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 2 (1 co-authored) | 1 | URL-encoding of realm names, safe path segments |
-| | [keycloak/terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) | 2 (2) | 2 | PKCE, SAML IdP `entity_id` |
-| | [authts/oidc-client-ts](https://github.com/authts/oidc-client-ts) · [react-oidc-context](https://github.com/authts/react-oidc-context) | 2 (2) | 2 | Correct sign-out event handling |
-| | [ducktors/turborepo-remote-cache](https://github.com/ducktors/turborepo-remote-cache) | 1 (1) | 2 | JWT role and scope claim checks |
-| 🌊 Data & Messaging | [debezium/debezium](https://github.com/debezium/debezium) · [pgjdbc/pgjdbc](https://github.com/pgjdbc/pgjdbc) | 2 (2) | 1 | Temporary replication slots |
-| | [apache/avro](https://github.com/apache/avro) | 1 (1) | – | Robustness against malformed input |
-| | [confluentinc/kafka-connect-jdbc](https://github.com/confluentinc/kafka-connect-jdbc) | 1 (1) | – | UUID column support |
-| | [dotnet/MQTTnet](https://github.com/dotnet/MQTTnet) | 1 (1) | 1 | Async message processing |
-| | [vernemq/docker-vernemq](https://github.com/vernemq/docker-vernemq) | 2 (2) | 3 | Secure WebSockets, `externalTrafficPolicy` |
-| | [camunda-community-hub/pyzeebe](https://github.com/camunda-community-hub/pyzeebe) | 1 (1) | 2 | Standard environment variable support |
-| | [cloudevents/sdk-javascript](https://github.com/cloudevents/sdk-javascript) | 1 (1) | 2 | Immutable, enumerable `data` field |
-| ☸️ Kubernetes & Cloud | [kubernetes-client/csharp](https://github.com/kubernetes-client/csharp) | 2 (1) | 2 | `LeaderElector` API, resource leak fix |
-| | [dotnet/dotnet-operator-sdk](https://github.com/dotnet/dotnet-operator-sdk) | 2 | 7 | Multi-target SDK support |
-| | [hashicorp/terraform-provider-azurerm](https://github.com/hashicorp/terraform-provider-azurerm) | – | 7 | Bug reports |
-| | Azure ([AKS](https://github.com/Azure/AKS), [aad-pod-identity](https://github.com/Azure/aad-pod-identity), [SDKs](https://github.com/Azure/azure-sdk-for-net), …) | 1 | 17 | Bug reports across AKS, SDKs, Functions |
-| ⚙️ .NET & Frontend | [graphql-dotnet/graphql-dotnet](https://github.com/graphql-dotnet/graphql-dotnet) | 1 (1) | – | `IGraphTypeFactory` |
-| | [open-feature/dotnet-sdk-contrib](https://github.com/open-feature/dotnet-sdk-contrib) · [Unleash/unleash-dotnet-sdk](https://github.com/Unleash/unleash-dotnet-sdk) | 2 (2) | 1 | Unleash provider, bootstrap NRE fix |
-| | [ReactiveX/rxjs](https://github.com/ReactiveX/rxjs) | 1 (1) | – | Subscription teardown fix |
-| 🚀 Release tooling | [semantic-release/cli](https://github.com/semantic-release/cli) | 2 (1) | – | npm OTP login |
+| 🧪 Testing | [Testcontainers for .NET](https://github.com/testcontainers/testcontainers-dotnet) | 5 (3) | – | Ryuk resource reaper, remote Docker host fixes |
+| | [Moby Ryuk](https://github.com/testcontainers/moby-ryuk) | 3 (3) | 2 | Signal handling, thread safety, prune logic |
+| | [Playwright](https://github.com/microsoft/playwright) | 1 (1) | 2 | Generic Linux support in browser registry |
+| 🔐 Identity | [Keycloak](https://github.com/keycloak/keycloak) | 2 (1 co-authored) | 1 | URL-encoding of realm names, safe path segments |
+| | [terraform-provider-keycloak](https://github.com/keycloak/terraform-provider-keycloak) | 2 (2) | 2 | PKCE, SAML IdP `entity_id` |
+| | [oidc-client-ts](https://github.com/authts/oidc-client-ts) · [react-oidc-context](https://github.com/authts/react-oidc-context) | 2 (2) | 2 | Correct sign-out event handling |
+| | [Turborepo Remote Cache](https://github.com/ducktors/turborepo-remote-cache) | 1 (1) | 2 | JWT role and scope claim checks |
+| 🌊 Data & Messaging | [Debezium](https://github.com/debezium/debezium) · [PostgreSQL JDBC Driver](https://github.com/pgjdbc/pgjdbc) | 2 (2) | 1 | Temporary replication slots |
+| | [Apache Avro](https://github.com/apache/avro) | 1 (1) | – | Fix for CVE-2021-43045 (malformed input) |
+| | [Kafka Connect JDBC Connector](https://github.com/confluentinc/kafka-connect-jdbc) | 1 (1) | – | UUID column support |
+| | [MQTTnet](https://github.com/dotnet/MQTTnet) | 1 (1) | 1 | Async message processing |
+| | [VerneMQ Docker image](https://github.com/vernemq/docker-vernemq) | 2 (2) | 3 | Secure WebSockets, `externalTrafficPolicy` |
+| | [Pyzeebe](https://github.com/camunda-community-hub/pyzeebe) | 1 (1) | 2 | Standard environment variable support |
+| | [CloudEvents JavaScript SDK](https://github.com/cloudevents/sdk-javascript) | 1 (1) | 2 | Immutable, enumerable `data` field |
+| ☸️ Kubernetes & Cloud | [Kubernetes C# Client](https://github.com/kubernetes-client/csharp) | 2 (1) | 2 | `LeaderElector` API, resource leak fix |
+| | [KubeOps](https://github.com/dotnet/dotnet-operator-sdk) | 2 | 7 | Multi-target SDK support |
+| | [Terraform Provider for Azure](https://github.com/hashicorp/terraform-provider-azurerm) | – | 7 | Bug reports |
+| | Azure ([AKS](https://github.com/Azure/AKS), [AAD Pod Identity](https://github.com/Azure/aad-pod-identity), [Azure SDK for .NET](https://github.com/Azure/azure-sdk-for-net), …) | 1 | 17 | Bug reports across AKS, SDKs, Functions |
+| ⚙️ .NET & Frontend | [GraphQL for .NET](https://github.com/graphql-dotnet/graphql-dotnet) | 1 (1) | – | `IGraphTypeFactory` |
+| | [OpenFeature .NET Contributions](https://github.com/open-feature/dotnet-sdk-contrib) · [Unleash .NET Client](https://github.com/Unleash/unleash-dotnet-sdk) | 2 (2) | 1 | Unleash provider, bootstrap NRE fix |
+| | [RxJS](https://github.com/ReactiveX/rxjs) | 1 (1) | – | Subscription teardown fix |
+| 🚀 Release tooling | [semantic-release-cli](https://github.com/semantic-release/cli) | 2 (1) | – | npm OTP login |
 
 ### 🐛 Issues & Bug Reports
 
 Besides PRs, I have reported **122 issues** to **79 external repositories**, mostly detailed bug reports with reproductions. The most frequent targets:
-`Azure` (17) · `dotnet` (10) · `hashicorp` (9) · `DataDog` (9) · `vernemq` (5) · `keycloak` (3) · `confluentinc` (3) · `projectcontour` (3), plus projects like `envoyproxy/envoy`, `moby/moby`, `kubernetes/ingress-nginx`, `curl/curl` ([credited](https://github.com/curl/curl/commit/39bbd1cafb2056ee349946073b86da5a7c9c4600)), `python/cpython`, `NixOS/nixpkgs` and `derailed/k9s`.
+`Azure` (17) · `dotnet` (10) · `hashicorp` (9) · `DataDog` (9) · `vernemq` (5) · `keycloak` (3) · `confluentinc` (3) · `projectcontour` (3), plus projects like [Envoy](https://github.com/envoyproxy/envoy), [Moby](https://github.com/moby/moby), [Ingress NGINX](https://github.com/kubernetes/ingress-nginx), [curl](https://github.com/curl/curl) ([credited](https://github.com/curl/curl/commit/39bbd1cafb2056ee349946073b86da5a7c9c4600)), [CPython](https://github.com/python/cpython), [Nixpkgs](https://github.com/NixOS/nixpkgs) and [K9s](https://github.com/derailed/k9s).
 
 <details>
 <summary>📜 All 58 pull requests to external projects</summary>
@@ -135,18 +135,18 @@ Besides PRs, I have reported **122 issues** to **79 external repositories**, mos
 
 | Repository | Role | Commits | PRs | Issues | Description |
 |---|---|:-:|:-:|:-:|---|
-| [single-page-application-server](https://github.com/codecentric/single-page-application-server) | Creator & maintainer | 72 | 1 | 11 | Hardened base image and Helm chart for serving SPAs |
-| [microsoft-entra-id-playground](https://github.com/codecentric/microsoft-entra-id-playground) | Author | 16 | – | – | Demo of service-to-service auth with Microsoft Entra ID |
-| [helm-charts](https://github.com/codecentric/helm-charts) | Contributor | 1 | 1 | – | `keycloakx` chart fix |
+| [Single Page Application Server](https://github.com/codecentric/single-page-application-server) | Creator & maintainer | 72 | 1 | 11 | Hardened base image and Helm chart for serving SPAs |
+| [Microsoft Entra ID Playground](https://github.com/codecentric/microsoft-entra-id-playground) | Author | 16 | – | – | Demo of service-to-service auth with Microsoft Entra ID |
+| [codecentric Helm Charts](https://github.com/codecentric/helm-charts) | Contributor | 1 | 1 | – | `keycloakx` chart fix |
 
-**single-page-application-server: notable work**
+**Single Page Application Server: notable work**
 - Runtime configuration for SPAs (`window.spaConfig`, `/config/default.yaml`) and correct caching of hashed and chunked resources
 - Content Security Policy handling (automatic WebSocket `connect-src`), source maps disabled by default, TLS hardening
 - Supply chain security: cosign-signed images, SBOM and provenance attestations
 - Kubernetes-ready: official Helm chart ([#14](https://github.com/codecentric/single-page-application-server/pull/14)), read-only root filesystem, numeric non-root user, `nginx-unprivileged` base image
 - Automated image rebuilds on new nginx releases, plus examples for Angular, React and Parcel
 
-Related: generic database configuration for the `keycloakx` chart ([thomasdarimont/helm-charts#1](https://github.com/thomasdarimont/helm-charts/pull/1)), the upstream of codecentric's Keycloak.X chart.
+Related: generic database configuration for the `keycloakx` chart ([#1](https://github.com/thomasdarimont/helm-charts/pull/1) in Thomas Darimont's Helm charts), the upstream of codecentric's Keycloak.X chart.
 
 ## 🛠️ Own Projects
 
