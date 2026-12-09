@@ -46,13 +46,6 @@ I like fixing things upstream instead of working around them. Below is a summary
 | | [RxJS](https://github.com/ReactiveX/rxjs) | 1 (1) | – | Subscription teardown fix |
 | 🚀 Release tooling | [semantic-release-cli](https://github.com/semantic-release/cli) | 2 (1) | – | npm OTP login |
 
-</details>
-
-### 🐛 Issues & Bug Reports
-
-Besides PRs, I have reported **122 issues** to **79 external repositories**, mostly detailed bug reports with reproductions. The most frequent targets:
-`Azure` (17) · `dotnet` (10) · `hashicorp` (9) · `DataDog` (9) · `vernemq` (5) · `keycloak` (3) · `confluentinc` (3) · `projectcontour` (3), plus projects like [Envoy](https://github.com/envoyproxy/envoy), [Moby](https://github.com/moby/moby), [Ingress NGINX](https://github.com/kubernetes/ingress-nginx), [curl](https://github.com/curl/curl) ([credited](https://github.com/curl/curl/commit/39bbd1cafb2056ee349946073b86da5a7c9c4600)), [CPython](https://github.com/python/cpython), [Nixpkgs](https://github.com/NixOS/nixpkgs) and [K9s](https://github.com/derailed/k9s).
-
 <details>
 <summary>📜 All 58 pull requests to external projects</summary>
 
@@ -116,6 +109,16 @@ Besides PRs, I have reported **122 issues** to **79 external repositories**, mos
 | 2015 | [viezel/NappJockey#9](https://github.com/viezel/NappJockey/pull/9) | Fix https://github.com/viezel/NappJockey/issues/8 | 🟣 merged |
 | 2015 | [facebook-csharp-sdk/http-helper#22](https://github.com/facebook-csharp-sdk/http-helper/pull/22) | Fixed: HttpHelper.UrlEncode didn't encode long strings. | 🟣 merged |
 | 2015 | [facebook-csharp-sdk/facebook-csharp-sdk#327](https://github.com/facebook-csharp-sdk/facebook-csharp-sdk/pull/327) | Fixed: HttpHelper.UrlEncode didn't encode long strings. | 🟣 merged |
+
+</details>
+
+</details>
+
+<details>
+<summary><h3>🐛 Issues & Bug Reports</h3></summary>
+
+Besides PRs, I have reported **122 issues** to **79 external repositories**, mostly detailed bug reports with reproductions. The most frequent targets:
+`Azure` (17) · `dotnet` (10) · `hashicorp` (9) · `DataDog` (9) · `vernemq` (5) · `keycloak` (3) · `confluentinc` (3) · `projectcontour` (3), plus projects like [Envoy](https://github.com/envoyproxy/envoy), [Moby](https://github.com/moby/moby), [Ingress NGINX](https://github.com/kubernetes/ingress-nginx), [curl](https://github.com/curl/curl) ([credited](https://github.com/curl/curl/commit/39bbd1cafb2056ee349946073b86da5a7c9c4600)), [CPython](https://github.com/python/cpython), [Nixpkgs](https://github.com/NixOS/nixpkgs) and [K9s](https://github.com/derailed/k9s).
 
 </details>
 
