@@ -5,11 +5,10 @@ This repository is the GitHub profile of `PSanetra`. `README.md` summarizes hist
 ## Structure of README.md
 
 1. Intro
-2. 📊 Overview: stats table
-3. 🌍 Open Source Contributions: highlights, table by project, issues summary, collapsible full PR list
-4. 🏢 codecentric: stats line, repository table, notable work
-5. 🛠️ Own Projects: stats line, project table
-6. 📅 Timeline: PRs and issues per year
+2. 🌍 Open Source Contributions: highlights, collapsible "PRs by Projects" table, issues summary, collapsible full PR list
+3. 🏢 Open Source by codecentric (collapsed): stats line, repository table, notable work
+4. 🛠️ Own Projects (collapsed): stats line, project table
+5. 📅 Timeline: PRs and issues per year
 
 Keep contributions to `codecentric/*` and `PSanetra/*` separate from external projects.
 
@@ -37,7 +36,7 @@ gh api -X GET search/commits -f q="\"Philip Sanetra\" -author:PSanetra"  # co-au
 - Highlights list only substantial contributions. Typos, docs-only and other trivial PRs belong in the full list only.
 - Don't show star counts.
 - Include forks only if they add significant exclusive features of their own (e.g. kfee).
-- Update the Overview numbers, the timeline and the full PR list together, and keep them consistent.
+- Update the timeline and the full PR list together, and keep them consistent.
 
 ## Editing and committing
 

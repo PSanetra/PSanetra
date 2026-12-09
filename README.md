@@ -3,19 +3,6 @@
 Software engineer at **[codecentric](https://github.com/codecentric)**, working on the .NET, Go, TypeScript and Java ecosystems, with a strong interest in **Kubernetes, cloud infrastructure, identity (OIDC/Keycloak/Entra ID), event streaming (Kafka/MQTT)** and developer tooling.
 I like fixing things upstream instead of working around them. Below is a summary of my open-source contributions since 2015.
 
-## 📊 Overview
-
-| | |
-|---|---|
-| 🗓️ **Active on GitHub since** | 2014 |
-| 🔀 **Pull requests to external projects** | **58** in 45 repositories / 38 organizations (**39 merged**, plus 1 landed as co-authored commit) |
-| 🐛 **Issues reported to external projects** | **122** in 79 repositories (100 resolved/closed) |
-| 🌍 **External repositories contributed to** | **108** (PRs or issues) |
-| 🏢 **codecentric** | **89 commits** · 2 PRs · 11 issues in 3 repositories |
-| 🛠️ **Own projects** | **1,000+ commits** · 16 public repositories |
-
-<sub>Numbers are taken from the GitHub API (default branches, December 2026). Mirrors and copies of upstream repositories are excluded.</sub>
-
 ## 🌍 Open Source Contributions
 
 ### ✨ Highlights
@@ -31,7 +18,8 @@ I like fixing things upstream instead of working around them. Below is a summary
 - **[Terraform provider for Keycloak](https://github.com/keycloak/terraform-provider-keycloak)** ([#170](https://github.com/keycloak/terraform-provider-keycloak/pull/170)): PKCE support for OIDC clients.
 - **[Kafka Connect JDBC Connector](https://github.com/confluentinc/kafka-connect-jdbc)** ([#477](https://github.com/confluentinc/kafka-connect-jdbc/pull/477)): Support for UUID columns.
 
-### 📦 By Project
+<details>
+<summary><h3>📦 PRs by Projects</h3></summary>
 
 | Area | Project | PRs (merged) | Issues | Notable work |
 |---|---|:-:|:-:|---|
@@ -57,6 +45,8 @@ I like fixing things upstream instead of working around them. Below is a summary
 | | [OpenFeature Providers for .NET](https://github.com/open-feature/dotnet-sdk-contrib) · [Unleash .NET Client](https://github.com/Unleash/unleash-dotnet-sdk) | 2 (2) | 1 | Unleash provider, bootstrap NRE fix |
 | | [RxJS](https://github.com/ReactiveX/rxjs) | 1 (1) | – | Subscription teardown fix |
 | 🚀 Release tooling | [semantic-release-cli](https://github.com/semantic-release/cli) | 2 (1) | – | npm OTP login |
+
+</details>
 
 ### 🐛 Issues & Bug Reports
 
@@ -129,7 +119,8 @@ Besides PRs, I have reported **122 issues** to **79 external repositories**, mos
 
 </details>
 
-## 🏢 codecentric
+<details>
+<summary><h2>🏢 Open Source by codecentric</h2></summary>
 
 **89 commits** · **2 PRs** (2 merged) · **11 issues** · **3 repositories** · active **2020 – 2026**
 
@@ -148,7 +139,10 @@ Besides PRs, I have reported **122 issues** to **79 external repositories**, mos
 
 Related: generic database configuration for the `keycloakx` chart ([#1](https://github.com/thomasdarimont/helm-charts/pull/1) in Thomas Darimont's Helm charts), the upstream of codecentric's Keycloak.X chart.
 
-## 🛠️ Own Projects
+</details>
+
+<details>
+<summary><h2>🛠️ Own Projects</h2></summary>
 
 **1,000+ commits** · **16 public repositories**
 
@@ -161,6 +155,8 @@ Related: generic database configuration for the `keycloakx` chart ([#1](https://
 | [demo-pod](https://github.com/PSanetra/demo-pod) | TypeScript | Demo service showing various aspects of Kubernetes Pods |
 | [http-db](https://github.com/PSanetra/http-db) | Go | Simple key-value database |
 | [entity-cache-js](https://github.com/PSanetra/entity-cache-js) | TypeScript | Manages JavaScript data in caches |
+
+</details>
 
 ## 📅 Timeline
 
