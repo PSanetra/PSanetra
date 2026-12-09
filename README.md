@@ -123,7 +123,7 @@ Besides PRs, I have reported **122 issues** to **79 external repositories**, mos
 </details>
 
 <details>
-<summary><h2>🏢 Open Source by codecentric</h2></summary>
+<summary><h2>🏢 Open Source @ codecentric</h2></summary>
 
 **89 commits** · **2 PRs** (2 merged) · **11 issues** · **3 repositories** · active **2020 – 2026**
 

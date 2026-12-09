@@ -6,7 +6,7 @@ This repository is the GitHub profile of `PSanetra`. `README.md` summarizes hist
 
 1. Intro
 2. 🌍 Open Source Contributions: highlights, collapsible "PRs by Projects" table, collapsible issues summary, collapsible full PR list
-3. 🏢 Open Source by codecentric (collapsed): stats line, repository table, notable work
+3. 🏢 Open Source @ codecentric (collapsed): stats line, repository table, notable work
 4. 🛠️ Own Projects (collapsed): stats line, project table
 5. 📅 Timeline: PRs and issues per year
 
